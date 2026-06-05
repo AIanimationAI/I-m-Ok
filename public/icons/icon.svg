@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ani Beseder app icon">
+  <rect width="512" height="512" rx="112" fill="#fbf6ef"/>
+  <circle cx="256" cy="240" r="144" fill="#e8f3f8"/>
+  <path fill="#587265" d="M256 351c-8 0-16-3-22-9l-78-78a56 56 0 0 1 79-79l21 21 21-21a56 56 0 1 1 79 79l-78 78c-6 6-14 9-22 9z"/>
+  <path fill="none" stroke="#26342e" stroke-width="22" stroke-linecap="round" d="M166 395h180"/>
+</svg>

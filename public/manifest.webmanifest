@@ -1,0 +1,17 @@
+{
+  "name": "Ani Beseder",
+  "short_name": "Ani Beseder",
+  "description": "A calm care-circle check-in demo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#f8efe4",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
