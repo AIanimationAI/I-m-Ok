@@ -1,16 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru" dir="ltr">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#f8efe4" />
-    <meta name="description" content="Ani Beseder care circle MVP demo" />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="apple-touch-icon" href="/icons/icon.svg" />
-    <title>Ani Beseder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Минималистичный каталог хлеба на закваске, ржаного хлеба и свежей выпечки."
+    />
+    <title>Каталог хлеба на закваске</title>
+    <link rel="stylesheet" href="./src/styles/variables.css" />
+    <link rel="stylesheet" href="./src/styles/global.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="logo-link" href="#top" aria-label="Home">
+          <img src="./src/assets/logo.png" alt="Bakery logo" class="header-logo" />
+        </a>
+        <div class="header-actions">
+          <nav class="nav-chips" aria-label="Main navigation" id="main-nav"></nav>
+          <div class="language-switcher" aria-label="Language switcher">
+            <button type="button" data-lang="ru">RU</button>
+            <button type="button" data-lang="en">EN</button>
+            <button type="button" data-lang="he">HE</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title"></section>
+      <section class="section shell" id="categories" aria-labelledby="categories-title"></section>
+      <section class="section shell" id="catalog" aria-labelledby="catalog-title"></section>
+      <section class="section band band-dark" id="sourdough" aria-labelledby="sourdough-title"></section>
+      <section class="section shell" id="storage" aria-labelledby="storage-title"></section>
+      <section class="section shell" id="why" aria-labelledby="why-title"></section>
+    </main>
+
+    <footer class="site-footer" id="contact"></footer>
+
+    <script src="./src/data/translations.js"></script>
+    <script src="./src/data/products.js"></script>
+    <script src="./src/app.js"></script>
   </body>
 </html>
