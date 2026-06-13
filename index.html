@@ -1,46 +1,37 @@
 <!doctype html>
 <html lang="ru" dir="ltr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Минималистичный каталог хлеба на закваске, ржаного хлеба и свежей выпечки."
-    />
-    <title>Каталог хлеба на закваске</title>
-    <link rel="stylesheet" href="./src/styles/variables.css" />
-    <link rel="stylesheet" href="./src/styles/global.css" />
-  </head>
-  <body>
-    <header class="site-header" id="top">
-      <div class="shell header-inner">
-        <a class="logo-link" href="#top" aria-label="Home">
-          <img src="./src/assets/logo.png" alt="Bakery logo" class="header-logo" />
-        </a>
-        <div class="header-actions">
-          <nav class="nav-chips" aria-label="Main navigation" id="main-nav"></nav>
-          <div class="language-switcher" aria-label="Language switcher">
-            <button type="button" data-lang="ru">RU</button>
-            <button type="button" data-lang="en">EN</button>
-            <button type="button" data-lang="he">HE</button>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" id="hero" aria-labelledby="hero-title"></section>
-      <section class="section shell" id="categories" aria-labelledby="categories-title"></section>
-      <section class="section shell" id="catalog" aria-labelledby="catalog-title"></section>
-      <section class="section band band-dark" id="sourdough" aria-labelledby="sourdough-title"></section>
-      <section class="section shell" id="storage" aria-labelledby="storage-title"></section>
-      <section class="section shell" id="why" aria-labelledby="why-title"></section>
-    </main>
-
-    <footer class="site-footer" id="contact"></footer>
-
-    <script src="./src/data/translations.js"></script>
-    <script src="./src/data/products.js"></script>
-    <script src="./src/app.js"></script>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Каталог хлеба на закваске</title>
+<style>
+:root{--bg:#ded3bd;--paper:#eee5d6;--ink:#18221e;--muted:#756d62;--line:rgba(24,34,30,.18);--gold:#b99a64}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}body[dir=rtl]{font-family:Arial,Helvetica,sans-serif}.shell{width:min(1120px,calc(100% - 32px));margin:auto}.top{position:sticky;top:0;z-index:10;background:rgba(222,211,189,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.head{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}.mark{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at center,var(--bg) 0 20%,var(--ink) 21% 100%);display:block;flex:0 0 auto}.actions{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap}.chip,.lang{border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);padding:12px 18px;font-size:16px;text-decoration:none;cursor:pointer}.chip:hover,.lang:hover,.chip.active,.lang.active{background:var(--ink);color:var(--paper)}.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:90px 16px;background:radial-gradient(circle at 50% 38%,rgba(238,229,214,.82),rgba(222,211,189,.95) 46%,rgba(24,34,30,.1))}.hero .mark{width:132px;height:132px;margin:0 auto 48px}.hero h1{font-size:clamp(52px,9vw,120px);line-height:.95;margin:0 0 28px}.hero p{font-size:clamp(20px,2vw,30px);max-width:850px;margin:0 auto;color:#303932}.section{padding:72px 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:700;margin:0 0 10px}.title{font-size:clamp(36px,5vw,70px);line-height:1;margin:0 0 24px}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;align-items:start}.card{padding:22px;text-align:center;min-width:0;animation:rise .36s ease both}.visual{width:min(220px,80%);aspect-ratio:1;border-radius:50%;margin:0 auto 22px;background:radial-gradient(circle at center,var(--bg) 0 18%,var(--ink) 19% 100%);box-shadow:0 18px 40px rgba(24,34,30,.12)}.cat{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:0 0 8px;color:#2f3934}.card h3{font-size:26px;line-height:1.12;margin:0 0 14px}.card p{margin:0;color:var(--muted);font-size:17px}.band{background:var(--ink);color:var(--paper)}.band p{color:#d9cfbd}.footer{padding:54px 0;border-top:1px solid var(--line);color:var(--muted)}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media(max-width:720px){.head{align-items:flex-start;padding:18px 0}.chip,.lang{padding:10px 13px;font-size:14px}.hero .mark{width:92px;height:92px;margin-bottom:34px}.section{padding:52px 0}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="shell head"><a href="#top" class="mark" aria-label="Home"></a><div class="actions"><nav id="nav"></nav><button class="lang" data-lang="ru">RU</button><button class="lang" data-lang="en">EN</button><button class="lang" data-lang="he">HE</button></div></div></header>
+<main id="top"><section class="hero"><div><span class="mark"></span><h1 id="heroTitle"></h1><p id="heroSub"></p></div></section><section class="section shell" id="catalog"><p class="eyebrow">Catalog</p><h2 class="title" id="catalogTitle"></h2><p id="note"></p><div class="filters" id="filters"></div><div class="grid" id="grid"></div></section><section class="section band" id="sourdough"><div class="shell"><p class="eyebrow" id="sourdoughLabel"></p><h2 class="title" id="sourdoughTitle"></h2><p id="sourdoughText"></p></div></section></main><footer class="footer" id="contact"><div class="shell"><p class="eyebrow" id="contactLabel"></p><h2 class="title">Chef Emanuel</h2><p>Телефон: +972 XX-XXX-XXXX · Instagram: @bread · Email: hello@example.com</p></div></footer>
+<script>
+const T={ru:{dir:'ltr',nav:['Каталог','Закваска','Контакты'],hero:'Хлеб — это любовь.',sub:'Мы печём хлеб на закваске: честный вкус, живое тесто, хорошее зерно и тепло, которое можно разделить.',all:'Все',sweet:'Сладкая выпечка',sourdough:'Хлеб на закваске',rye:'Ржаной хлеб',other:'Прочее',catalog:'Каталог',note:'Простой список хлеба и выпечки без лишних деталей.',comp:'Состав',about:'Польза хлеба на закваске',aboutText:'Хлеб на закваске — это хлеб с характером. Он требует времени, внимания и живого процесса брожения. Такой хлеб любят за глубокий вкус, крепкую корочку и ощущение настоящего ремесла.',contact:'Контакты'},en:{dir:'ltr',nav:['Catalog','Sourdough','Contact'],hero:'Bread is love.',sub:'We bake sourdough with honest flavor, living dough, good grain, and warmth meant to be shared.',all:'All',sweet:'Sweet pastries',sourdough:'Sourdough bread',rye:'Rye bread',other:'Other',catalog:'Catalog',note:'A simple list of bread and bakes without extra detail.',comp:'Ingredients',about:'Why sourdough',aboutText:'Sourdough is bread with character. It takes time, care, and a living fermentation process. People love it for deep flavor, firm crust, and honest craft.',contact:'Contact'},he:{dir:'rtl',nav:['קטלוג','מחמצת','יצירת קשר'],hero:'לחם זה אהבה.',sub:'אנחנו אופים לחמי מחמצת עם טעם אמיתי, בצק חי, דגן טוב וחום שאפשר לחלוק.',all:'הכול',sweet:'מאפים מתוקים',sourdough:'לחמי מחמצת',rye:'לחמי שיפון',other:'אחר',catalog:'קטלוג',note:'רשימה פשוטה של לחמים ומאפים בלי פרטים מיותרים.',comp:'רכיבים',about:'למה מחמצת',aboutText:'לחם מחמצת הוא לחם עם אופי. הוא דורש זמן, תשומת לב ותהליך תסיסה חי. אוהבים אותו בזכות טעם עמוק, קרום טוב ומלאכת יד אמיתית.',contact:'יצירת קשר'}};
+const P=[
+{id:'tartine',cat:'sourdough',ru:'Тартин',en:'Tartine',he:'טרטין',cru:'Пшеничная закваска. Пшеничная мука 80%, цельнозерновая пшеничная мука 20%, соль.',cen:'Wheat sourdough. Wheat flour 80%, whole wheat flour 20%, salt.',che:'מחמצת חיטה. קמח חיטה 80%, קמח חיטה מלא 20%, מלח.'},
+{id:'kafri',cat:'sourdough',ru:'Кафри "бриют"',en:'Country "Briut"',he:'לחם כפרי "בריוט"',cru:'Пшеничная закваска, пшеничная мука, ржаная мука, ржаной солод, семена и соль.',cen:'Wheat sourdough, wheat flour, rye flour, rye malt, seeds, and salt.',che:'מחמצת חיטה, קמח חיטה, קמח שיפון, לתת שיפון, זרעים ומלח.'},
+{id:'vermont',cat:'sourdough',ru:'Вермонтский',en:'Vermont Sourdough',he:'ורמונט',cru:'Состав уточняется.',cen:'Ingredients to be confirmed.',che:'הרכיבים יעודכנו בהמשך.'},
+{id:'spelt',cat:'sourdough',ru:'Хлеб из спельты "Харпушит"',en:'Spelt Bread "Harpushit"',he:'לחם כוסמין "חרפושית"',cru:'Пшеничная закваска, цельнозерновая спельта 60%, белая спельта 40%.',cen:'Wheat sourdough, whole spelt flour 60%, white spelt flour 40%.',che:'מחמצת חיטה, קמח כוסמין מלא 60%, קמח כוסמין לבן 40%.'},
+{id:'riga',cat:'rye',ru:'Рижский "Рига"',en:'Riga Rye',he:'ריז׳סקי "ריגה"',cru:'Ржаная закваска, ржаная мука 70%, пшеничная мука 30%, соль.',cen:'Rye sourdough, rye flour 70%, wheat flour 30%, salt.',che:'מחמצת שיפון, קמח שיפון 70%, קמח חיטה 30%, מלח.'},
+{id:'rye-seeds',cat:'rye',ru:'Ржаной с семечками',en:'Rye with Seeds',he:'שיפון עם זרעים',cru:'100% ржаная мука, семечки подсолнечника, комбуча, соль, ржаная закваска.',cen:'100% rye flour, sunflower seeds, kombucha, salt, rye sourdough.',che:'100% קמח שיפון, גרעיני חמנייה, קומבוצ׳ה, מלח, מחמצת שיפון.'},
+{id:'black-jack',cat:'rye',ru:'БЛЭК ДЖЕК — ржаной',en:'BLACK JACK Rye',he:'בלאק ג׳ק - שיפון',cru:'Ржаная закваска, 100% ржаная мука, тёмное пиво, лён, подсолнечник и тыква.',cen:'Rye sourdough, 100% rye flour, dark beer, flax, sunflower, and pumpkin seeds.',che:'מחמצת שיפון, 100% קמח שיפון, בירה שחורה, פשתן, חמנייה ודלעת.'},
+{id:'borodinsky',cat:'rye',ru:'Бородинский — ржаной с кориандром',en:'Borodinsky Rye with Coriander',he:'בורודינסקי - שיפון עם כוסברה',cru:'Ржаная закваска, ржаная мука, ферментированный солод, финиковый сироп, кориандр, соль.',cen:'Rye sourdough, rye flour, fermented malt, date syrup, coriander, salt.',che:'מחמצת שיפון, קמח שיפון, לתת מותסס, סירופ תמרים, כוסברה, מלח.'},
+{id:'focaccia-dolce',cat:'sweet',ru:'Фокачча дольче: шоколадная, абрикосовая',en:'Focaccia Dolce: chocolate, apricot',he:'פוקאצ׳ה דולצ׳ה: שוקולד, משמש',cru:'Сладкая фокачча в ассортименте.',cen:'Sweet focaccia assortment.',che:'פוקאצ׳ה מתוקה במבחר.'},
+{id:'brioche',cat:'sweet',ru:'Бриошь',en:'Brioche',he:'בריוש',cru:'Состав уточняется.',cen:'Ingredients to be confirmed.',che:'הרכיבים יעודכנו בהמשך.'},
+{id:'vatrushka',cat:'sweet',ru:'Ватрушка',en:'Vatrushka',he:'וטрушקה',cru:'Сладкая сдобная выпечка с творожной начинкой.',cen:'Sweet enriched pastry with a cheese filling.',che:'מאפה שמרים מתוק עם מילוי גבינה.'},
+{id:'scone',cat:'other',ru:'Скон',en:'Scone',he:'סקון',cru:'Состав уточняется.',cen:'Ingredients to be confirmed.',che:'הרכיבים יעודכנו בהמשך.'},
+{id:'japanese-milk',cat:'other',ru:'Японский молочный',en:'Japanese milk bread',he:'לחם חלב יפני',cru:'Состав уточняется.',cen:'Ingredients to be confirmed.',che:'הרכיבים יעודכנו בהמשך.'},
+{id:'mini-baguette',cat:'other',ru:'Мини-багет',en:'Mini baguette',he:'מיני בגט',cru:'Подробный состав уточняется.',cen:'Full ingredients to be confirmed.',che:'הרכיבים המלאים יעודכנו בהמשך.'},
+{id:'focaccia',cat:'other',ru:'Фокачча в разных вкусах',en:'Focaccia in assorted flavors',he:'פוקאצ׳ה במגוון טעמים',cru:'Дрожжевое тесто высокой гидратации, пшеничная мука, Манитоба, киноа, соль.',cen:'High-hydration yeast dough, wheat flour, Manitoba, quinoa, salt.',che:'בצק שמרים בהידרציה גבוהה, קמח חיטה, מניטובה, קינואה, מלח.'},
+{id:'feta-bagel',cat:'other',ru:'Бейгл-фета',en:'Feta Bagel',he:'בייגל פטה',cru:'Бейгл с фетой. Остальной состав уточняется.',cen:'Bagel with feta. Full ingredients to be confirmed.',che:'בייגל עם פטה. שאר הרכיבים יעודכנו בהמשך.'}
+];
+let lang='ru',filter='all';const cats=['all','sweet','sourdough','rye','other'];function x(){return T[lang]}function name(p){return p[lang]}function comp(p){return p['c'+lang]}function setLang(l){lang=l;document.documentElement.lang=l;document.body.dir=x().dir;render()}function setFilter(f){filter=f;renderGrid();renderFilters()}function catLabel(c){return c==='all'?x().all:x()[c]}function render(){document.title=x().catalog;document.getElementById('heroTitle').textContent=x().hero;document.getElementById('heroSub').textContent=x().sub;document.getElementById('catalogTitle').textContent=x().catalog;document.getElementById('note').textContent=x().note;document.getElementById('sourdoughLabel').textContent=x().nav[1];document.getElementById('sourdoughTitle').textContent=x().about;document.getElementById('sourdoughText').textContent=x().aboutText;document.getElementById('contactLabel').textContent=x().contact;document.querySelectorAll('.lang').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));document.getElementById('nav').innerHTML=`<a class="chip" href="#catalog">${x().nav[0]}</a><a class="chip" href="#sourdough">${x().nav[1]}</a><a class="chip" href="#contact">${x().nav[2]}</a>`;renderFilters();renderGrid()}function renderFilters(){document.getElementById('filters').innerHTML=cats.map(c=>`<button class="chip ${filter===c?'active':''}" data-cat="${c}">${catLabel(c)}</button>`).join('');document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>setFilter(b.dataset.cat))}function renderGrid(){const list=filter==='all'?P:P.filter(p=>p.cat===filter);document.getElementById('grid').innerHTML=list.map((p,i)=>`<article class="card" style="animation-delay:${(i%12)*25}ms"><div class="visual"></div><p class="cat">${catLabel(p.cat)}</p><h3>${name(p)}</h3><p><b>${x().comp}</b> ${comp(p)}</p></article>`).join('')}document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));render();
+</script>
+</body>
 </html>
